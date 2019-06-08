@@ -49,4 +49,13 @@ Mitigation:
   1. https://hackerone.com/reports/248668
   2. https://hackerone.com/reports/347139
   
- 
+ 5. Broken Authentication 
+ Mitigation:
+  1. Minimise CORS implementation. 
+  2. Prevent web server directory listing and ensure file metadata and backed-up files are not accessible via server's 
+  root directory.
+  3. Impose rate limiting on API and controller access.
+  4. invalidate access tokens when user logs out. 
+
+ RealWorld Examples: 
+  1. https://hackerone.com/reports/293470
