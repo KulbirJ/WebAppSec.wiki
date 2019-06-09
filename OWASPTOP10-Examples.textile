@@ -1,6 +1,3 @@
-# Service might return same response to an attack request as original response. More examples coming soon 
-
-
 1. Injection  
 Mitigation:
   1. Filtering, Validating, Encoding and Escaping 
@@ -38,6 +35,7 @@ Mitigation:
   2. Secure Flag on set for cookies : https://hackerone.com/reports/345166
   
  =================================================
+
  4. XML External Entities (XXE) 
  Mitigation:
   1. Disable XML external entity and DTD processing in XML parsers. 
@@ -64,6 +62,7 @@ Mitigation:
   1. https://hackerone.com/reports/293470
 
 ===============================================
+
 6. Security Miss-configuration
   Mitigation:
   1. Minimalist approach to web apps- disable what is not needed. 
@@ -77,10 +76,22 @@ Mitigation:
   1. US department of defense example https://hackerone.com/reports/289846
   
  =======================================================
- 7. Corss-Site Scripting(XSS) -> Stored XSS, Reflected XSS
+
+7. Corss-Site Scripting(XSS) -> Stored XSS, Reflected XSS, DOM based XSS
   Mitigation:
   1. Validating, Filtering, encoding & escaping methods.
   2. Use frameworks which escape XSS by design 
   
   RealWorld Example:
-  
+  1. Reflected XSS uber :https://hackerone.com/reports/191810
+  2. Dom Based XSS in DuckDuckGO search engine : https://hackerone.com/reports/405191
+\n
+8. Insecure Deserialisation:
+  Mitigation:
+  1. Not to accept serialised objects from untrusted sources. 
+  RealWorld Examples:
+  1. Insecure Deserialisation vulnerability in Vanila forums  https://hackerone.com/reports/410237
+
+
+
+
