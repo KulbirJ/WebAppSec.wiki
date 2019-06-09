@@ -48,8 +48,8 @@ Mitigation:
  RealWorld Examples:
   1. https://hackerone.com/reports/248668
   2. https://hackerone.com/reports/347139
-  
- 5. Broken Authentication 
+==========================================================  
+5. Broken Authentication 
  Mitigation:
   1. Minimise CORS implementation. 
   2. Prevent web server directory listing and ensure file metadata and backed-up files are not accessible via server's 
@@ -59,3 +59,6 @@ Mitigation:
 
  RealWorld Examples: 
   1. https://hackerone.com/reports/293470
+
+===============================================
+6. Security Miss-configuration
